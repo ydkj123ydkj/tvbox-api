@@ -1,0 +1,128 @@
+{
+  "homepage": "https://github.com/tvbox-js/tvbox",
+  "wallPaper": "https://api.xhEvIe.cn/xhApi.php?app=xg&xg=fGyRnNVI",
+  "logo": "",
+  "sites": [
+    {
+      "key": "douban",
+      "name": "豆瓣推荐",
+      "type": 1,
+      "api": "https://api.112356.cn/rrt/wy.php",
+      "search": 1,
+      "playable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡影视",
+      "type": 1,
+      "api": "https://cj.ffzybf.com/api.php/provide/vod/",
+      "search": 1,
+      "playable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "bfzy",
+      "name": "暴风影视",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "search": 1,
+      "playable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "subo",
+      "name": "速博影视",
+      "type": 1,
+      "api": "https://suboboapi.com/api.php/provide/vod/",
+      "search": 1,
+      "playable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "imzj",
+      "name": "影视资源",
+      "type": 1,
+      "api": "https://www.izjapi.com/api.php/provide/vod/",
+      "search": 1,
+      "playable": 1,
+      "changeable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "直播①",
+      "type": 0,
+      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "直播②",
+      "type": 0,
+      "url": "https://gsergfv5h4.v.glitch.me/tv/m3u/iptv.m3u",
+      "playerType": 1
+    }
+  ],
+  "parse": [
+    {
+      "name": "聚合",
+      "url": "https://jx.zui.cm/?url=",
+      "type": 0
+    },
+    {
+      "name": "虾米",
+      "url": "https://jx.xmflv.com/?url=",
+      "type": 0
+    },
+    {
+      "name": "爱豆",
+      "url": "https://jx.aidouer.net/?url=",
+      "type": 0
+    }
+  ],
+  "rules": [
+    {
+      "name": "量子",
+      "hosts": [
+        "resou",
+        "cj.lziapi",
+        "www.lanzoum.com"
+      ],
+      "regex": [
+        "#.*$",
+        "https://resou.*?\\.m3u8"
+      ]
+    },
+    {
+      "name": "非凡",
+      "hosts": [
+        "cj.ffzyz.com",
+        "ffzybf.com"
+      ],
+      "regex": [
+        ".m3u8",
+        "/m3u8.php?t1=mv&m2=1#.*/video/.*"
+      ]
+    },
+    {
+      "name": "暴风",
+      "hosts": [
+        "bfzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY.*?END",
+        "https://bfzy.*?\\.m3u8"
+      ]
+    },
+    {
+      "name": "索尼",
+      "hosts": [
+        "suonizy"
+      ],
+      "regex": [
+        "#.*shared\\.php",
+        "https://szzx.*?\\.m3u8"
+      ]
+    }
+  ]
+}
